@@ -17,6 +17,8 @@
 * [Flash Cards](https://quizlet.com/Kasey_Bonifacio/folders/web-fundamentals-how-the-web-works/sets) on Quizlet
 
 ### Practice
+* Experiment on [messwithdns.net](https://messwithdns.net/)
+* Dissect an .htaccess file and journal your findings. Sparkbox.com’s [.htaccess](https://github.com/sparkbox/seesparkbox.com/blob/main/ee/.htaccess) has a lot of interesting things happening.
 
 ## 📓 Web APIs
 ### Learning Objectives
