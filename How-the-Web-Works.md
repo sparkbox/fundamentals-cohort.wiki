@@ -1,4 +1,4 @@
-[HTTP](#HTTML) | [How a Url Becomes a Web Page](#How-a-URL-Becomes-a-Web-Page) | [Anatomy of a URL](#Anatomy-of-a-URL) | [Web APIs](#Web-APIs)
+[HTTP](#HTTML) | [How a Url Becomes a Web Page](#how-a-url-becomes-a-web-page) | [Anatomy of a URL](#anatomy-of-a-url) | [Web APIs](#web-apis)
 
 ## HTTP
 ### Learning Objectives
