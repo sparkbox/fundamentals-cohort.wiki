@@ -1,27 +1,27 @@
 [HTTP](#HTTML) | [How a Url Becomes a Web Page](#how-a-url-becomes-a-web-page) | [Anatomy of a URL](#anatomy-of-a-url) | [Web APIs](#web-apis)
 
-## HTTP
+## 📓 HTTP
 ### Learning Objectives
 
 ### Resources
 
 ### Practice
 
-## How a Url Becomes a Web Page
+## 📓 How a Url Becomes a Web Page
 ### Learning Objectives
 
 ### Resources
 
 ### Practice
 
-## Anatomy of a URL
+## 📓 Anatomy of a URL
 ### Learning Objectives
 
 ### Resources
 
 ### Practice
 
-## Web APIs
+## 📓 Web APIs
 ### Learning Objectives
 
 ### Resources
