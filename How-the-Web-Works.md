@@ -9,6 +9,11 @@
 * Confidently read and modify .htaccess files
 
 ### Resources
+* [An Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview) article by MDN
+* [HTTP Tutorial](https://www.tutorialspoint.com/http/index.htm) article by Tutorials Point
+* [The Ultimate Guide to .htaccess files](https://code.tutsplus.com/tutorials/the-ultimate-guide-to-htaccess-files--net-4757) article by Tuts+
+* [HTTP The Definitive Guide](https://www.dropbox.com/sh/ti0qrycuxbyr9j2/AACqGmVtYR7mR1knCToL4flxa?dl=0) on the Sparkbox Bookshelf
+* [Flash Cards](https://quizlet.com/Kasey_Bonifacio/folders/web-fundamentals-how-the-web-works/sets) on Quizlet
 
 ### Practice
 
