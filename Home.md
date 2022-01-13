@@ -8,4 +8,4 @@
 * [Languages](https://github.com/sparkbox/fundamentals-cohort/Languages)
 * [Process](https://github.com/sparkbox/fundamentals-cohort/Process)
 * Security
-* Testing Quality & Confidence
+* [Testing Quality & Confidence](https://github.com/sparkbox/fundamentals-cohort/wiki/Testing-Quality,-&-Confidence)
