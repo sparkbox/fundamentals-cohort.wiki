@@ -13,6 +13,7 @@
 * [HTTP Tutorial](https://www.tutorialspoint.com/http/index.htm) article by Tutorials Point
 * [The Ultimate Guide to .htaccess files](https://code.tutsplus.com/tutorials/the-ultimate-guide-to-htaccess-files--net-4757) article by Tuts+
 * [HTTP The Definitive Guide](https://www.dropbox.com/sh/ti0qrycuxbyr9j2/AACqGmVtYR7mR1knCToL4flxa?dl=0) on the Sparkbox Bookshelf
+* [Anatomy of a URL](https://whimsical.com/anatomy-of-a-url-pSTi3PCqweDF6NfcAyJNo) Diagram
 * [Flash Cards](https://quizlet.com/Kasey_Bonifacio/folders/web-fundamentals-how-the-web-works/sets) on Quizlet
 
 ### Practice
