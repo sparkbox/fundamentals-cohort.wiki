@@ -4,8 +4,8 @@
 * Testing Quality & Confidence
 * Security
 * DevOps
-* Collaboration & Communication
-* Process
-* Languages
+* [Collaboration & Communication](https://github.com/sparkbox/fundamentals-cohort/Collaboration-&-Communication)
+* [Process](https://github.com/sparkbox/fundamentals-cohort/Process)
+* [Languages](https://github.com/sparkbox/fundamentals-cohort/Languages)
 * Hosting & Infrastructure Platforms
 * Frameworks
