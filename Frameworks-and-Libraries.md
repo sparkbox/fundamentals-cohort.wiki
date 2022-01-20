@@ -1,6 +1,6 @@
 ### Learning objectives
 
-- Proficiency in at least one modern component-based UI framework
+- Proficiency in at least one modern, component-based UI framework
   - React
   - Vue
   - Angular
