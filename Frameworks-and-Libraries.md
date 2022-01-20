@@ -1,9 +1,9 @@
 ### Learning objectives
 
 - Proficiency in at least one modern, component-based UI framework, for example:
-  - React
-  - Vue
-  - Angular
+  - [React](https://reactjs.org/)
+  - [Vue](https://vuejs.org/)
+  - [Angular](https://angular.io/)
 - Understand shared concepts across frameworks
   - Thinking in "components"
   - Declarative templating
