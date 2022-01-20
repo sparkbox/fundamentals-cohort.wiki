@@ -1,5 +1,9 @@
-## Foundry Resources
+- Understand the purpose of automated testing
+- Understand the testing pyramid and the roles of various types of tests
+- Understand the anatomy of a unit tests
+- Understand the basics of UI / Component testing
 
+## Foundry Resources
 
 * [Introduction to Software Testing](https://sparkbox.com/foundry/software_testing_introduction_unit_testing_component_testing_integration_testing_end_to_end_testing)
 * Unit Testing
