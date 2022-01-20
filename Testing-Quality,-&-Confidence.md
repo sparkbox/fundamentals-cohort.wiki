@@ -1,7 +1,7 @@
 ## Foundry Resources
 
 
-* [Introduction to the Software Testing Pyramid](https://sparkbox.com/foundry/software_testing_introduction_unit_testing_component_testing_integration_testing_end_to_end_testing)
+* [Introduction to Software Testing](https://sparkbox.com/foundry/software_testing_introduction_unit_testing_component_testing_integration_testing_end_to_end_testing)
 * Unit Testing
     * [Testing the Components and Behaviors of Your Design System](https://sparkbox.com/foundry/design_system_component_testing_unit_testing_behavior_testing)
     * [Get Better at Unit Testing with Mocha, Chai, and JSDOM](https://sparkbox.com/foundry/improve_unit_testing_with_mocha_chai_jsdom)
