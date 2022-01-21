@@ -4,7 +4,7 @@
 
 * [Collaboration & Communication](https://github.com/sparkbox/fundamentals-cohort/wiki/Collaboration-&-Communication)
 * [DevOps](https://github.com/sparkbox/fundamentals-cohort/wiki/DevOps)
-* Frameworks
+* [Frameworks](https://github.com/sparkbox/fundamentals-cohort/wiki/Frameworks-and-Libraries)
 * Hosting & Infrastructure Platforms
 * [How the Web Works](https://github.com/sparkbox/fundamentals-cohort/wiki/How-the-Web-Works)
 * [Languages](https://github.com/sparkbox/fundamentals-cohort/wiki/Languages)
