@@ -17,7 +17,7 @@
 - [Of Mice and BEM: Getting Past Common Problems with CSS Organization](https://sparkbox.com/foundry/bem_css_organization) on the Foundry
 - [BEM By Example](https://sparkbox.com/foundry/bem_by_example) on the Foundry
 - [Thoughtful CSS Architecture](https://sparkbox.com/foundry/thoughtful_css_architecture)
-- [CSS Validator] from W3C
+- [CSS Validator](https://jigsaw.w3.org/css-validator/) from W3C
 
 ### Practice
 - Complete all of the levels of [Flexbox Froggy](https://flexboxfroggy.com/) or [Grid Garden](https://codepip.com/games/grid-garden/)
