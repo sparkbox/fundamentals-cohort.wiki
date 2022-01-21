@@ -9,8 +9,7 @@
 
 ## 📓 CSS
 ### Learning Objectives
-- BEM naming convention
-- ITCSS for CSS organization
+- Know how to use the [BEM](http://getbem.com/) naming convention and [ITCSS](https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/) for CSS organization and why they are helpful
 - Know how to validate your compiled CSS and resolve errors
 
 ### Resources
