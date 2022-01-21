@@ -1,7 +1,40 @@
-* HTML
-* CSS
-  * BEM
-  * ITCSS
-* Javascript
-* How to not break accessibility
-  * When should you use ARIA
+[HTML](#html) | [CSS](#css) | [Javascript](#javascript) | [Accessibility Basics](#accessibility-basics)
+
+## 📓 HTML
+### Learning Objectives
+
+### Resources
+
+### Practice
+
+## 📓 CSS
+### Learning Objectives
+- BEM naming convention
+- ITCSS for CSS organization
+- Know how to validate your compiled CSS and resolve errors
+
+### Resources
+- [CSS Almanac](https://css-tricks.com/almanac/) on CSS-Tricks
+- [Of Mice and BEM: Getting Past Common Problems with CSS Organization](https://sparkbox.com/foundry/bem_css_organization) on the Foundry
+- [BEM By Example](https://sparkbox.com/foundry/bem_by_example) on the Foundry
+- [Thoughtful CSS Architecture](https://sparkbox.com/foundry/thoughtful_css_architecture)
+- [CSS Validator] from W3C
+
+### Practice
+- Complete all of the levels of [Flexbox Froggy](https://flexboxfroggy.com/) or [Grid Garden](https://codepip.com/games/grid-garden/)
+- Compete in a [CSS Battle](https://cssbattle.dev/) - _challenge a Sparkboxer and compare your solutions_
+
+## 📓 Javascript
+### Learning Objectives
+
+### Resources
+
+### Practice
+
+## 📓 Accessibility Basics
+### Learning Objectives
+- When to use ARIA
+
+### Resources
+
+### Practice
