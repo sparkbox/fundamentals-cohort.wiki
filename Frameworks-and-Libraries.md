@@ -11,4 +11,4 @@
 
 ### Resources
 - [Thinking in React](https://reactjs.org/docs/thinking-in-react.html)
-- [Learning Patterns](https://www.dropbox.com/s/52sdcxw85gijjkt/learning-patterns.pdf?dl=0)
+- Learning Patterns: [Sparkbox bookshelf](https://www.dropbox.com/s/52sdcxw85gijjkt/learning-patterns.pdf?dl=0) [Web Articles](https://www.patterns.dev/posts/)
