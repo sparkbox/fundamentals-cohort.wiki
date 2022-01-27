@@ -36,5 +36,7 @@
 - When to use ARIA
 
 ### Resources
+- [HTML: A good basis for accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML) article by MDN
+- [WAVE](https://wave.webaim.org/extension/) - browser extension for web accessibility evaluation 
 
 ### Practice
