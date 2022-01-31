@@ -25,6 +25,12 @@
 
 ### Resources
 
+### Tools
+Useful tools for debugging HTTP requests/responses
+- [PostMan](https://www.postman.com/downloads/) is a GUI based client for interacting with API calls.
+- [curl](https://curl.se/) is a terminal-bbased HTTP client. While not as user-friendly as Postman, it's much more power, scriptable, and available by default in my environments (run `which curl`, it's probably already installed on your machine). 
+
+
 ### Practice
 
 
