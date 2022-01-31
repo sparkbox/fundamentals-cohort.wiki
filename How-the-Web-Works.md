@@ -24,14 +24,15 @@
 ### Learning Objectives
 
 ### Resources
+- [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)
 
 ### Tools
 Useful tools for debugging HTTP requests/responses
 - [PostMan](https://www.postman.com/downloads/) is a GUI based client for interacting with API calls.
 - [curl](https://curl.se/) is a terminal-bbased HTTP client. While not as user-friendly as Postman, it's much more power, scriptable, and available by default in my environments (run `which curl`, it's probably already installed on your machine). 
+- [Axios](https://github.com/axios/axios) is a popular JS library for async HTTP requests. It offers a higher-level, easier to use API than Fetch API.
 
 
 ### Practice
-- Choose an API from [this list of public APIs](https://github.com/public-apis/public-apis). Interact with it using `curl` or Postman. Or both!
-
+- Choose an API from [this list of public APIs](https://github.com/public-apis/public-apis). Interact with it using curl, Postman, fetch API or axios.
 
