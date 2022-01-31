@@ -32,5 +32,6 @@ Useful tools for debugging HTTP requests/responses
 
 
 ### Practice
+- Choose an API from [this list of public APIs](https://github.com/public-apis/public-apis). Interact with it using `curl` or Postman. Or both!
 
 
