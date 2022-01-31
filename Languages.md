@@ -33,7 +33,8 @@
   - Procedural Programming
 
 ### Resources
-- [Eric Elliot: Composing Software](https://medium.com/javascript-scene/composing-software-the-book-f31c77fc3ddc)
+- [JavaScript Allongé](https://leanpub.com/javascriptallongesix/read) is both a deep dive into the building blocks of JavaScript and book of recipes to use those building blocks.
+- [Composing Software](https://medium.com/javascript-scene/composing-software-the-book-f31c77fc3ddc) is an exploration of Function and Object Oriented programming in JavaScript.
 
 ### Practice
 - [Refactoring Code Challenge](https://github.com/sparkbox/code-challenge-gilded-rose)
