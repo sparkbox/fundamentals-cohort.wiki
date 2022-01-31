@@ -32,6 +32,7 @@
   - Procedural Programming
 
 ### Resources
+- [Eric Elliot: Composing Software](https://medium.com/javascript-scene/composing-software-the-book-f31c77fc3ddc)
 
 ### Practice
 - [Refactoring Code Challenge](https://github.com/sparkbox/code-challenge-gilded-rose)
