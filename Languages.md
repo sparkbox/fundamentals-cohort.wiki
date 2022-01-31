@@ -26,6 +26,10 @@
 
 ## 📓 Javascript
 ### Learning Objectives
+- Understand multi-paradigm nature of JavaScript and when to apply different paradigms:
+  - Object Oriented Programming
+  - Functional Programming
+  - Procedural Programming
 
 ### Resources
 
