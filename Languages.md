@@ -37,6 +37,7 @@
 - [Refactoring Code Challenge](https://github.com/sparkbox/code-challenge-gilded-rose)
 - [TypeScript Code Challenge](https://github.com/sparkbox/code-challenge-dnd)
 - [Testing Code Challenge](https://github.com/sparkbox/testing-code-challenge)
+- [Object Oriented Programming Code Challenge](https://github.com/sparkbox/apprentice-oop-exercise)
 
 ## 📓 Accessibility Basics
 ### Learning Objectives
