@@ -30,6 +30,9 @@
 ### Resources
 
 ### Practice
+- [Refactoring Code Challenge](https://github.com/sparkbox/code-challenge-gilded-rose)
+- [TypeScript Code Challenge](https://github.com/sparkbox/code-challenge-dnd)
+- [Testing Code Challenge](https://github.com/sparkbox/testing-code-challenge)
 
 ## 📓 Accessibility Basics
 ### Learning Objectives
