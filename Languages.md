@@ -23,7 +23,7 @@
 - [Thoughtful CSS Architecture](https://sparkbox.com/foundry/thoughtful_css_architecture)
 - [CSS Validator](https://jigsaw.w3.org/css-validator/) from W3C
 - [How to Style HTML with CSS](https://www.digitalocean.com/community/tutorial_series/how-to-style-html-with-css) on Digital Ocean
-- [Sassmeister](https://www.sassmeister.com/) is an online tool that allows you to examine the output of your Scss/Sass code.
+- [Sassmeister](https://www.sassmeister.com/) is an online tool that allows you to examine the output of your Scss/Sass code
 
 ### Practice
 - Complete all of the levels of [Flexbox Froggy](https://flexboxfroggy.com/) or [Grid Garden](https://codepip.com/games/grid-garden/)
