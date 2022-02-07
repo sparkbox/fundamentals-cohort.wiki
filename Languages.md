@@ -1,4 +1,4 @@
-[HTML](#html) | [CSS](#css) | [Javascript](#javascript) | [Accessibility Basics](#accessibility-basics)
+[HTML](#html) | [CSS](#css) | [Javascript](#javascript)
 
 ## 📓 HTML
 ### Learning Objectives
@@ -45,14 +45,3 @@
 - [TypeScript Code Challenge](https://github.com/sparkbox/code-challenge-dnd)
 - [Testing Code Challenge](https://github.com/sparkbox/testing-code-challenge)
 - [Object Oriented Programming Code Challenge](https://github.com/sparkbox/apprentice-oop-exercise)
-
-## 📓 Accessibility Basics
-### Learning Objectives
-- When to use ARIA
-
-### Resources
-- [HTML: A good basis for accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML) article by MDN
-- [WAVE](https://wave.webaim.org/extension/) - browser extension for web accessibility evaluation 
-- [The Dangers of Using WAI-ARIA Incorrectly](https://sparkbox.com/foundry/using_wai-aria_aria-hidden_aria-label_aria-live_correctly)
-
-### Practice
