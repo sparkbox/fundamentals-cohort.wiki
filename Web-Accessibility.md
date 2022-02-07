@@ -1,6 +1,9 @@
 ## 📓 Accessibility Basics
 ### Learning Objectives
-- When to use ARIA
+- When to use (or not use) ARIA
+- How semantic HTML affects web accessibility
+- How CSS affects web accessibility
+- Accessibility testing techniques and how they fit into your workflow
 
 ### Resources
 - [HTML: A good basis for accessibility](https://developer.mozilla.org/en-US/docs/Learn/Accessibility/HTML) article by MDN
