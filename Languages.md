@@ -28,6 +28,7 @@
 ### Practice
 - Complete all of the levels of [Flexbox Froggy](https://flexboxfroggy.com/) or [Grid Garden](https://codepip.com/games/grid-garden/)
 - Compete in a [CSS Battle](https://cssbattle.dev/) - _challenge a Sparkboxer and compare your solutions_
+- Play [CSS Speedrun](https://css-speedrun.netlify.app/) to practice CSS selectors
 
 ## 📓 Javascript
 ### Learning Objectives
