@@ -22,6 +22,7 @@
 ## Communication
 - [Learning to Work with a Team](https://sparkbox.com/foundry/how_to_learn_collaboration_teamwork_skill)
 - [How to Give Empathetic, Constructive Feedback](https://sparkbox.com/foundry/how_to_give_constructive_feedback)
+- [GitHub Pull Requests for Everyone](https://www.youtube.com/watch?app=desktop&v=LqOcx-CtN0w&ab_channel=JSConf)
 
 **TODO:**
 - Presenting
