@@ -1,9 +1,22 @@
 # Working as a team
-* https://sparkbox.com/foundry/how_to_learn_collaboration_teamwork_skill
-# Git
-* Pull Requests and Commit Messages (the Sparkbox way): https://github.com/sparkbox/standard/blob/main/code-style/git/README.md
-* Rebasing: https://sparkbox.com/foundry/advanced_git_techniques_rebasing_interactive_rebase_with_git
-* Screwing up git (and recovering): https://sparkbox.com/foundry/solutions_to_github_issues_with_git_merges_and_commits
-# @todo Additional Topics
-* Presenting
-* Agile, Scrum, Kanban
+## Collaboration
+
+### Team Structure
+- [A Project Manager’s Best Friend: The Technical Lead](https://sparkbox.com/foundry/web_development_project_manager_tech_lead)
+
+**TODO:**
+- Agile, Scrum, Kanban
+- Decomping
+  - Interpreting Designs/Component Structure
+- Estimation
+  - Pointing cards
+  - Timeboxing
+  - What is in or out of scope
+
+## Communication
+- [Learning to Work with a Team](https://sparkbox.com/foundry/how_to_learn_collaboration_teamwork_skill)
+- [How to Give Empathetic, Constructive Feedback](https://sparkbox.com/foundry/how_to_give_constructive_feedback)
+
+**TODO:**
+- Presenting
+
