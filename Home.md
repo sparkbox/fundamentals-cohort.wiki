@@ -3,6 +3,7 @@
 ## Topics:
 
 * [Collaboration & Communication](https://github.com/sparkbox/fundamentals-cohort/wiki/Collaboration-&-Communication)
+* Design Systems
 * [DevOps](https://github.com/sparkbox/fundamentals-cohort/wiki/DevOps)
 * [Frameworks](https://github.com/sparkbox/fundamentals-cohort/wiki/Frameworks-and-Libraries)
 * Hosting & Infrastructure Platforms
@@ -12,4 +13,3 @@
 * [Security](https://github.com/sparkbox/fundamentals-cohort/wiki/Security)
 * [Testing Quality & Confidence](https://github.com/sparkbox/fundamentals-cohort/wiki/Testing-Quality,-&-Confidence)
 * [Web Accessibility](https://github.com/sparkbox/fundamentals-cohort/wiki/Web-Accessibility)
-* Design Systems
