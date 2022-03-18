@@ -8,7 +8,7 @@
 * Hosting & Infrastructure Platforms
 * [How the Web Works](https://github.com/sparkbox/fundamentals-cohort/wiki/How-the-Web-Works)
 * [Languages](https://github.com/sparkbox/fundamentals-cohort/wiki/Languages)
-* [Process](https://github.com/sparkbox/fundamentals-cohort/wiki/Process)
+* [Development Process](https://github.com/sparkbox/fundamentals-cohort/wiki/Development-Process)
 * [Security](https://github.com/sparkbox/fundamentals-cohort/wiki/Security)
 * [Testing Quality & Confidence](https://github.com/sparkbox/fundamentals-cohort/wiki/Testing-Quality,-&-Confidence)
 * [Web Accessibility](https://github.com/sparkbox/fundamentals-cohort/wiki/Web-Accessibility)
