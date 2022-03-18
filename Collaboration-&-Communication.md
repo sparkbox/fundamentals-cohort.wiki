@@ -9,10 +9,11 @@
 - [Software Estimates and Seinfeld’s Cabinets](https://sparkbox.com/foundry/determining_budgeting_approaches_for_software_estimates_from_scope_of_work)
 - [Let’s Talk: Setting a Development Project Up for Success](https://sparkbox.com/foundry/development_project_success_through_determining_project_scope_project_goals_project_transparency)
 
+### Decomping
+- [How and Why we Decomp: Breaking Your Website Design Into Small, Manageable Pieces](https://sparkbox.com/foundry/web_design_process_decomposition_exercise)
+
 **TODO:**
 - Agile, Scrum, Kanban
-- Decomping
-  - Interpreting Designs/Component Structure
 - Estimation
   - Pointing cards
   - Timeboxing
