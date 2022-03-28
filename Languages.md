@@ -40,6 +40,7 @@
 ### Resources
 - [JavaScript Allongé](https://leanpub.com/javascriptallongesix/read) is a deep dive into the building blocks of JavaScript and book of recipes to use those building blocks.
 - [Composing Software](https://medium.com/javascript-scene/composing-software-the-book-f31c77fc3ddc) is an exploration of Functional and Object Oriented programming in JavaScript.
+- [Learning JavaScript Design Patterns](https://www.patterns.dev/posts/classic-design-patterns) is collection of useful front-end patterns for JavaScript, rendering and performance.
 
 ### Practice
 - [Refactoring Code Challenge](https://github.com/sparkbox/code-challenge-gilded-rose)
