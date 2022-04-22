@@ -36,5 +36,5 @@
 * Speedcurve
 
 # Resources
-[CSS-Wizardry](https://csswizardry.com/) by Harry Roberts (actually way more about web perf than CSS nowadays)
-[Web Perf Courses](https://csswizardry.gumroad.com/) by Harry Roberts
+* [CSS-Wizardry](https://csswizardry.com/) by Harry Roberts (actually way more about web perf than CSS nowadays)
+* [Web Perf Courses](https://csswizardry.gumroad.com/) by Harry Roberts
