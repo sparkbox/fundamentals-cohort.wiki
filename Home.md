@@ -3,7 +3,7 @@
 ## Topics:
 
 * [Collaboration & Communication](https://github.com/sparkbox/fundamentals-cohort/wiki/Collaboration-&-Communication)
-* Design Systems
+* [Design Systems](https://github.com/sparkbox/fundamentals-cohort/wiki/Design-Systems)
 * [Development Process](https://github.com/sparkbox/fundamentals-cohort/wiki/Development-Process)
 * [DevOps](https://github.com/sparkbox/fundamentals-cohort/wiki/DevOps)
 * [Frameworks](https://github.com/sparkbox/fundamentals-cohort/wiki/Frameworks-and-Libraries)
