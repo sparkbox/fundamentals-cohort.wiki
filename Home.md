@@ -2,6 +2,8 @@
 
 ## Topics:
 
+
+* [Contribution guidelines](https://github.com/sparkbox/fundamentals-cohort/wiki/Contribution-Guidelines)
 * [Collaboration & Communication](https://github.com/sparkbox/fundamentals-cohort/wiki/Collaboration-&-Communication)
 * [Design Systems](https://github.com/sparkbox/fundamentals-cohort/wiki/Design-Systems)
 * [Development Process](https://github.com/sparkbox/fundamentals-cohort/wiki/Development-Process)
