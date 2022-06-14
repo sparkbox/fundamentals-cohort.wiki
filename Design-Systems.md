@@ -50,6 +50,7 @@ These categories are presented with some examples of what might be included in e
 
 ## Other Considerations
 * A plan for onboarding new people and maintaining consensus.
+* A way for subscribers to submit requests or contribute to the system (maintains consensus).
 * A graceful depreciation process for removing or changing parts of the system.
 * A plan for updating the system in relation to brand updates and technical requirements.
 * Details for where to find the assets needed to uphold the system (documentation, visuals, assets, guides).
