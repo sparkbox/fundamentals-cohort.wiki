@@ -21,3 +21,7 @@
 
 ### Practice
 - Review the [purposefully inaccessible example site](https://000434427.codepen.website/) to find accessibility barriers. Make a note of which issues you think could be detected by automated testing tools and which could only be found by a person through manual testing. Review your findings against the [list of known issues](https://sparkbox.com/foundry/website_accessibility_audit_website_accessibility_checker_evaluation#the-accessibility-issues).
+
+### Sparkbox's Accessible Component Library
+
+[:fire: sparkbox/kindling](https://github.com/sparkbox/kindling) - This project is a work-in-progress.
