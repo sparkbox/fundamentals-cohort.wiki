@@ -45,6 +45,16 @@
 
 ### Practice
 - [Refactoring Code Challenge](https://github.com/sparkbox/code-challenge-gilded-rose)
-- [TypeScript Code Challenge](https://github.com/sparkbox/code-challenge-dnd)
 - [Testing Code Challenge](https://github.com/sparkbox/testing-code-challenge)
 - [Object Oriented Programming Code Challenge](https://github.com/sparkbox/apprentice-oop-exercise)
+
+### 📘 Typescript
+#### Learning Objectives
+- Understand static typing and its benefits and drawbacks
+- Know how to define your own types and best practices surrounding type definitions
+
+#### Resources
+- [TypeScript Documentation](https://www.typescriptlang.org/docs/)
+
+#### Practice
+- [TypeScript Code Challenge](https://github.com/sparkbox/code-challenge-dnd)
