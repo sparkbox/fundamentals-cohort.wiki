@@ -1,6 +1,6 @@
 ## 📓 Accessibility Basics
-[Introduction to web Accessibility at Sparkbox](https://github.com/sparkbox/standard/tree/main/accessibility/introduction)
-
+- [Introduction to web Accessibility at Sparkbox](https://github.com/sparkbox/standard/tree/main/accessibility/introduction)
+- [Learn Accessibility](https://web.dev/learn/accessibility/)
 ### Learning Objectives
 - When to use (or not use) ARIA
 - How semantic HTML affects web accessibility
